@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cápsula - Gerador de Looks</title>
+
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <h1>Cápsula</h1>
+  <h2 style="text-align: center; border: none; margin-top: 0;">Gerador de Look do Dia</h2>
+  <p style="text-align: center;">Descreva o clima e sua rotina de hoje para que nossa IA estilista monte o seu look <em>Classic Chic Effortless</em>.</p>
+  
+  <textarea id="prompt" placeholder="Ex.: Hoje faz frio e bastante vento. Vou passar a tarde no laboratório codando projetos e no fim do dia tenho uma apresentação acadêmica..."></textarea>
+  
+  <button onclick="enviar()">Consultar Estilista</button>
+  
+  <div id="resposta">Seu look personalizado aparecerá aqui.</div>
+
+  <script>
+    async function enviar() {
+      const prompt = document.getElementById("prompt").value;
+      const output = document.getElementById("resposta");
+      output.innerHTML = "<p><em>A estilista da Cápsula está analisando seu armário...</em></p>";
+
+      try {
+        const response = await fetch("/api/llm", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ prompt })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          output.innerHTML = `<p style="color: red;">${data.erro || "Erro desconhecido."}</p>`;
+          return;
+        }
+
+        output.innerHTML = marked.parse(data.resposta);
+        
+      } catch (error) {
+        output.innerHTML = `<p style="color: red;">Erro ao conectar com a API local.</p>`;
+      }
+    }
+  </script>
+</body>
+</html>

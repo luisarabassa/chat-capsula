@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap');
+
+:root {
+  --color-cream: #FFFBFA;
+  --color-chocolate: #34120F;
+  --color-burgundy: #560B18;
+}
+
+body { 
+  font-family: 'Montserrat', sans-serif; 
+  max-width: 850px; 
+  margin: 40px auto; 
+  background-color: var(--color-cream); 
+  color: var(--color-chocolate);
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+h1, h2, h3, h4 { 
+  font-family: 'EB Garamond', serif; 
+  color: var(--color-burgundy); 
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+h1 { font-size: 2.5rem; text-align: center; }
+h2 { font-size: 2rem; border-bottom: 1px solid var(--color-chocolate); padding-bottom: 5px; }
+
+textarea { 
+  width: 100%; 
+  height: 120px; 
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px; 
+  border: 1px solid var(--color-chocolate);
+  border-radius: 8px;
+  padding: 12px;
+  background-color: transparent;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--color-burgundy);
+  box-shadow: 0 0 5px rgba(86, 11, 24, 0.2);
+}
+
+button { 
+  padding: 12px 24px; 
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px; 
+  font-weight: 600;
+  cursor: pointer; 
+  background-color: var(--color-burgundy); 
+  color: var(--color-cream);
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 20px auto;
+}
+
+button:hover { 
+  background-color: var(--color-chocolate); 
+}
+
+#resposta { 
+  background: #ffffff; 
+  padding: 30px; 
+  border-left: 5px solid var(--color-burgundy);
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  margin-top: 30px;
+}
+
+#resposta strong {
+  font-weight: 600;
+  color: var(--color-burgundy);
+}
+
+#resposta ul {
+  padding-left: 20px;
+}
+
+#resposta li {
+  margin-bottom: 10px;
+}
+
+#resposta hr {
+  border: 0;
+  height: 1px;
+  background-color: rgba(52, 18, 15, 0.2);
+  margin: 30px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 0.95rem;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(52, 18, 15, 0.1);
+  text-align: left;
+}
+
+th {
+  background-color: var(--color-chocolate);
+  color: var(--color-cream);
+  font-weight: 600;
+  font-family: 'EB Garamond', serif;
+  font-size: 1.1rem;
+}
+
+tr:hover {
+  background-color: rgba(52, 18, 15, 0.02);
+}
