@@ -2,7 +2,7 @@
 
 ## Objetivo do Projeto
 
-Inteligência artificial central da **Cápsula**, uma plataforma focada em moda inteligente e guarda-roupas cápsula. O sistema atua como uma estilista virtual com uma finalidade clara: auxiliar o usuário a montar um "Look do Dia" assertivo e sofisticado. 
+Inteligência artificial auxiliar da **Cápsula**, uma plataforma focada em moda inteligente e guarda-roupas cápsula. O sistema atua como uma estilista virtual com uma finalidade clara: auxiliar o usuário a montar um "Look do Dia" assertivo e sofisticado.
 
 O sistema recebe os dados de clima e a rotina diária do usuário e, utilizando o modelo via OpenRouter com um prompt de sistema direcionado, entrega uma recomendação estruturada. A IA avalia a usabilidade, o conforto e a adequação aos diferentes ambientes do dia, sugerindo combinações que promovam a inclusão e a expressão autêntica da identidade do usuário, refletindo o tom elegante da marca.
 
